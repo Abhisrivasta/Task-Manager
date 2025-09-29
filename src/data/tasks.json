@@ -1,0 +1,58 @@
+[
+  {
+    "id": 1,
+    "title": "Learn React Hooks",
+    "description": "Familiarize myself with useState, useEffect, and custom hooks.",
+    "status": "completed",
+    "priority": "low",
+    "dueDate": "2025-10-15"
+  },
+  {
+    "id": 2,
+    "title": "Build a RESTful API",
+    "description": "Create a backend server using Node.js and Express to manage tasks.",
+    "status": "todo",
+    "priority": "high",
+    "dueDate": "2025-10-20"
+  },
+  {
+    "id": 3,
+    "title": "Read 'The Lean Startup'",
+    "description": "Finish the first five chapters and take notes on key concepts.",
+    "status": "todo",
+    "priority": "medium",
+    "dueDate": "2025-10-30"
+  },
+  {
+    "id": 4,
+    "title": "Go grocery shopping",
+    "description": "Buy milk, bread, eggs, and vegetables for the week.",
+    "status": "completed",
+    "priority": "low",
+    "dueDate": "2025-09-29"
+  },
+  {
+    "id": 5,
+    "title": "Exercise for 30 minutes",
+    "description": "Do a light workout or go for a jog.",
+    "status": "todo",
+    "priority": "low",
+    "dueDate": "2025-09-29"
+  },
+  {
+    "id": 6,
+    "title": "Review pull requests",
+    "description": "Check and merge pending code changes for the team.",
+    "status": "todo",
+    "priority": "high",
+    "dueDate": "2025-10-01"
+  },
+  {
+    "id": 7,
+    "title": "Plan weekend trip",
+    "description": "Research destinations and book accommodation.",
+    "status": "todo",
+    "priority": "medium",
+    "dueDate": "2025-11-05"
+  }
+]
